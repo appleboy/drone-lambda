@@ -4,7 +4,7 @@ go 1.26.12
 
 require (
 	github.com/aws/aws-sdk-go v1.55.8
-	github.com/gookit/goutil v0.8.6
+	github.com/gookit/goutil v0.10.0
 	github.com/joho/godotenv v1.5.1
 	github.com/urfave/cli/v2 v2.27.7
 )
